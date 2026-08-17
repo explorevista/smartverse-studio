@@ -15,7 +15,7 @@ export default function NotFound() {
             Page Not Found
           </Typography>
           <Typography as="p" variant="body-md" muted className="mt-4">
-            The page you're looking for doesn't exist or has been moved.
+             The page you&apos;re looking for doesn&apos;t exist or has been moved.
           </Typography>
           <div className="mt-8">
             <Button asChild variant="gradient" size="lg">

@@ -1,0 +1,13 @@
+[35mapp/layout.tsx[m[36m:[m[32m12[m[36m:[mimport { analyticsConfig } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/analytics/google-analytics.tsx[m[36m:[m[32m2[m[36m:[mimport { analyticsConfig } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/navigation/footer.tsx[m[36m:[m[32m5[m[36m:[mimport { headquarters, founder, ecosystemProjects, socialLinks } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/navigation/navbar.tsx[m[36m:[m[32m8[m[36m:[mimport { headquarters } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/cta-banner.tsx[m[36m:[m[32m7[m[36m:[mimport { headquarters, ecosystemProjects } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/ecosystem-overview.tsx[m[36m:[m[32m7[m[36m:[mimport { ecosystemProjects } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/featured-tools.tsx[m[36m:[m[32m7[m[36m:[mimport { featuredTools, ecosystemProjects } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/features.tsx[m[36m:[m[32m16[m[36m:[mimport { headquarters, platformFeatures } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/founder.tsx[m[36m:[m[32m6[m[36m:[mimport { founder, headquarters } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/hero.tsx[m[36m:[m[32m7[m[36m:[mimport { headquarters, ecosystemProjects, founder } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/mission.tsx[m[36m:[m[32m5[m[36m:[mimport { headquarters } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/statistics.tsx[m[36m:[m[32m5[m[36m:[mimport { headquarters, ecosystemProjects } [1;31mfrom "@/data/ecosystem"[m;
+[35mcomponents/sections/timeline.tsx[m[36m:[m[32m4[m[36m:[mimport { roadmapPhases } [1;31mfrom "@/data/ecosystem"[m;

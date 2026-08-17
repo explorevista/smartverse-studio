@@ -2,9 +2,36 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 
 export default function robots(): MetadataRoute.Robots {
-  const base = siteConfig.productionUrl;
+  const baseUrl = siteConfig.urls.production;
+
   return {
-    rules: { userAgent: "*", allow: "/", disallow: ["/dashboard", "/auth"] },
-    ...(base ? { sitemap: `${base}/sitemap.xml` } : {}),
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: [
+          "/api/",
+          "/admin/",
+          "/dashboard/",
+          "/private/",
+          "/_next/",
+        ],
+      },
+      {
+        userAgent: "Googlebot",
+        allow: "/",
+      },
+      {
+        userAgent: "Bingbot",
+        allow: "/",
+      },
+      {
+        userAgent: "GPTBot",
+        allow: "/",
+      },
+    ],
+
+    sitemap: `${baseUrl}/sitemap.xml`,
+    host: baseUrl,
   };
 }
